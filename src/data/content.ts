@@ -146,6 +146,7 @@ export const DIRECTORS: CompanyDirector[] = [
     name: "Sarvesh Milind Phodkar",
     role: "Director — Operations & Fleet Technology",
     title: "Director",
+    imageSrc: "/images/directors/sarvesh-phodkar.jpg",
     experience: "Corporate Fleet Operations & Client Logistics",
     bio: "Directs operational route execution, driver compliance frameworks, ad-hoc fleet dispatch, and connected client service management across the Mumbai Metropolitan Region.",
     focus: "Fleet Operations, Rapid Ad-Hoc Deployment & Connected Client Experience",
